@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>5x4 Fixed Frames (320x240)</title>
+  <style>
+    :root{
+      --frame-w: 320px;
+      --frame-h: 240px;
+      --gap: 12px;
+    }
+
+    html,body{
+      height:100%;
+      margin:0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:#f4f4f6;
+      color:#222;
+    }
+
+    .wrap{
+      padding:20px;
+      box-sizing:border-box;
+    }
+
+    /* Container that holds rows. Allow horizontal scroll if needed */
+    .rows {
+      display:flex;
+      flex-direction:column;
+      gap: var(--gap);
+      max-width: calc((var(--frame-w) * 5) + (var(--gap) * 4));
+      overflow-x:auto;
+      padding-bottom:8px;
+    }
+
+    /* Each row is a horizontal flex container of 5 fixed-size frames */
+    .row {
+      display:flex;
+      gap: var(--gap);
+      /* ensure the row's width equals 5 frames + gaps to avoid wrapping */
+      width: calc((var(--frame-w) * 5) + (var(--gap) * 4));
+      box-sizing:content-box;
+    }
+
+    .frame {
+      width: var(--frame-w);
+      height: var(--frame-h);
+      background: #fff;
+      border: 1px solid #cfcfcf;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:14px;
+      color:#333;
+      box-sizing:border-box;
+      position:relative;
+      overflow:hidden;
+    }
+
+    /* Example inner content styling */
+    .frame .label {
+      text-align:center;
+      padding:8px;
+    }
+
+    /* Small screens: allow scaling down by using CSS transform to fit if desired */
+    @media (max-width: calc(var(--frame-w) * 5 + var(--gap) * 4)) {
+      /* If viewport narrower than full width, allow horizontal scroll on container.
+         We keep each frame fixed size; do not wrap. */
+      .rows { overflow-x:auto; }
+    }
+
+    /* Optional: show grid guide for debugging */
+    .frame::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h2>5 columns × 4 rows — frames 320×240</h2>
+
+    <div class="rows">
+      <!-- Row 1 -->
+      <div class="row">
+        <div class="frame"><div class="label"></div>
+		<iframe width="320" height="240" src="https://rtsp.me/embed/EhheaeGS/" frameborder="0" title="RTSP Stream Player" allowfullscreen>
+Iframes not supported. Broadcasting <a href="https://rtsp.me/" title = "rtsp video steaming service"> rtsp.me</a> player </iframe></div>
+        <div class="frame"><div class="label"></div>
+		<iframe width="320" height="240" src="https://rtsp.me/embed/8ydAStyy/" frameborder="0" title="RTSP Stream Player" allowfullscreen>
+Iframes not supported. Broadcasting <a href="https://rtsp.me/" title = "rtsp video steaming service"> rtsp.me</a> player </iframe></div>
+        <div class="frame"><div class="label"></div>
+		<iframe width="320" height="240" src="https://rtsp.me/embed/fTnZ3eKE/" frameborder="0" title="RTSP Stream Player" allowfullscreen>
+Iframes not supported. Broadcasting <a href="https://rtsp.me/" title = "rtsp video steaming service"> rtsp.me</a> player </iframe></div>
+        <div class="frame"><div class="label"></div>
+		<iframe width="320" height="240" src="https://rtsp.me/embed/7DBKQt24/" frameborder="0" title="RTSP Stream Player" allowfullscreen>
+Iframes not supported. Broadcasting <a href="https://rtsp.me/" title = "rtsp video steaming service"> rtsp.me</a> player </iframe></div>
+        <div class="frame"><div class="label"></div>
+		<iframe width="320" height="240" src="https://rtsp.me/embed/iBF8D2sh/" frameborder="0" title="RTSP Stream Player" allowfullscreen>
+Iframes not supported. Broadcasting <a href="https://rtsp.me/" title = "rtsp video steaming service"> rtsp.me</a> player </iframe></div>
+      </div>
+
+      <!-- Row 2 -->
+      <div class="row">
+        <div class="frame"><div class="label"></div>
+		<iframe width="320" height="240" src="https://rtsp.me/embed/he29tKYG/" frameborder="0" title="RTSP Stream Player" allowfullscreen>
+Iframes not supported. Broadcasting <a href="https://rtsp.me/" title = "rtsp video steaming service"> rtsp.me</a> player </iframe></div>
+        <div class="frame"><div class="label"></div>
+		<iframe width="320" height="240" src="https://rtsp.me/embed/6f3EfHd5/" frameborder="0" title="RTSP Stream Player" allowfullscreen>
+Iframes not supported. Broadcasting <a href="https://rtsp.me/" title = "rtsp video steaming service"> rtsp.me</a> player </iframe></div>
+        <div class="frame"><div class="label"></div>
+		<iframe width="320" height="240" src="https://rtsp.me/embed/4FAz5d99/" frameborder="0" title="RTSP Stream Player" allowfullscreen>
+Iframes not supported. Broadcasting <a href="https://rtsp.me/" title = "rtsp video steaming service"> rtsp.me</a> player </iframe></div>
+        <div class="frame"><div class="label"></div>
+		<iframe width="320" height="240" src="https://rtsp.me/embed/n4B655Z7/" frameborder="0" title="RTSP Stream Player" allowfullscreen>
+Iframes not supported. Broadcasting <a href="https://rtsp.me/" title = "rtsp video steaming service"> rtsp.me</a> player </iframe></div>
+        <div class="frame"><div class="label"></div>
+		<iframe width="320" height="240" src="https://rtsp.me/embed/STiK79RY/" frameborder="0" title="RTSP Stream Player" allowfullscreen>
+Iframes not supported. Broadcasting <a href="https://rtsp.me/" title = "rtsp video steaming service"> rtsp.me</a> player </iframe></div>
+      </div>
+
+      <!-- Row 3 -->
+      <div class="row">
+        <div class="frame"><div class="label"></div>
+		<iframe width="320" height="240" src="https://rtsp.me/embed/Eayd82fN/" frameborder="0" title="RTSP Stream Player" allowfullscreen>
+Iframes not supported. Broadcasting <a href="https://rtsp.me/" title = "rtsp video steaming service"> rtsp.me</a> player </iframe></div>
+        <div class="frame"><div class="label"></div>
+		<iframe width="320" height="240" src="https://rtsp.me/embed/fD8Anra2/" frameborder="0" title="RTSP Stream Player" allowfullscreen>
+Iframes not supported. Broadcasting <a href="https://rtsp.me/" title = "rtsp video steaming service"> rtsp.me</a> player </iframe></div>
+        <div class="frame"><div class="label"></div>
+		<iframe width="320" height="240" src="https://rtsp.me/embed/sdnn4TYr/" frameborder="0" title="RTSP Stream Player" allowfullscreen>
+Iframes not supported. Broadcasting <a href="https://rtsp.me/" title = "rtsp video steaming service"> rtsp.me</a> player </iframe></div>
+        <div class="frame"><div class="label"></div>
+		<iframe width="320" height="240" src="https://rtsp.me/embed/ZBRsSZK5/" frameborder="0" title="RTSP Stream Player" allowfullscreen>
+Iframes not supported. Broadcasting <a href="https://rtsp.me/" title = "rtsp video steaming service"> rtsp.me</a> player </iframe></div>
+        <div class="frame"><div class="label"></div>
+		<iframe width="320" height="240" src="https://rtsp.me/embed/82zeGD3t/" frameborder="0" title="RTSP Stream Player" allowfullscreen>
+Iframes not supported. Broadcasting <a href="https://rtsp.me/" title = "rtsp video steaming service"> rtsp.me</a> player </iframe></div>
+      </div>
+
+      <!-- Row 4 -->
+      <div class="row">
+        <div class="frame"><div class="label"></div>
+		<iframe width="320" height="240" src="https://rtsp.me/embed/6hnaE3nT/" frameborder="0" title="RTSP Stream Player" allowfullscreen>
+Iframes not supported. Broadcasting <a href="https://rtsp.me/" title = "rtsp video steaming service"> rtsp.me</a> player </iframe></div>
+        <div class="frame"><div class="label"></div>
+		<iframe width="320" height="240" src="https://rtsp.me/embed/HKSKBRDE/" frameborder="0" title="RTSP Stream Player" allowfullscreen>
+Iframes not supported. Broadcasting <a href="https://rtsp.me/" title = "rtsp video steaming service"> rtsp.me</a> player </iframe></div>
+        <div class="frame"><div class="label"></div>
+		<iframe width="320" height="240" src="https://rtsp.me/embed/ThfZQD3y/" frameborder="0" title="RTSP Stream Player" allowfullscreen>
+Iframes not supported. Broadcasting <a href="https://rtsp.me/" title = "rtsp video steaming service"> rtsp.me</a> player </iframe></div>
+        <div class="frame"><div class="label"></div>
+		<iframe width="320" height="240" src="https://rtsp.me/embed/ShhryiDZ/" frameborder="0" title="RTSP Stream Player" allowfullscreen>
+Iframes not supported. Broadcasting <a href="https://rtsp.me/" title = "rtsp video steaming service"> rtsp.me</a> player </iframe></div>
+        <div class="frame"><div class="label"></div>
+		<iframe width="320" height="240" src="https://rtsp.me/embed/N7b3Z4As/" frameborder="0" title="RTSP Stream Player" allowfullscreen>
+Iframes not supported. Broadcasting <a href="https://rtsp.me/" title = "rtsp video steaming service"> rtsp.me</a> player </iframe></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
